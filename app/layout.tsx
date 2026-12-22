@@ -16,6 +16,8 @@ export default function RootLayout({
     <html lang="en">
       <body className="font-sans">
         <Providers>{children}</Providers>
+        {/* Vercel Web Analytics: cookieless page view counts */}
+        <script defer src="/_vercel/insights/script.js" />
       </body>
     </html>
   )
