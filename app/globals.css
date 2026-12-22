@@ -32,6 +32,29 @@ body {
   }
 }
 
+/* Consent banner (public/consent.js) */
+:root {
+  --consent-bg: #ffffff;
+  --consent-fg: #111827;
+  --consent-muted: #4b5563;
+  --consent-accent: #1e3a8a;
+  --consent-accent-fg: #ffffff;
+  --consent-border: #d1d5db;
+  --consent-radius: 8px;
+  --consent-button-radius: 8px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --consent-bg: #1f2937;
+    --consent-fg: #f9fafb;
+    --consent-muted: #d1d5db;
+    --consent-accent: #93c5fd;
+    --consent-accent-fg: #111827;
+    --consent-border: #4b5563;
+  }
+}
+
 /* Leaflet CSS overrides */
 .leaflet-container {
   width: 100%;
