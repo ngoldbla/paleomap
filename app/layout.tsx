@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Script from 'next/script'
 import './globals.css'
 import { Providers } from '@/components/Providers'
 
@@ -16,8 +17,8 @@ export default function RootLayout({
     <html lang="en">
       <body className="font-sans">
         <Providers>{children}</Providers>
-        {/* Vercel Web Analytics: cookieless page view counts */}
-        <script defer src="/_vercel/insights/script.js" />
+        {/* Asks first; loads Vercel Web Analytics only after a yes. */}
+        <Script src="/consent.js" strategy="afterInteractive" data-site="this site" data-privacy="/privacy" />
       </body>
     </html>
   )

@@ -24,6 +24,11 @@ export default function Home() {
         <p className="text-blue-100">
           Explore continental drift from Pangea to present day
         </p>
+        <p className="mt-1 text-sm text-blue-100">
+          <button type="button" data-consent-open="" className="underline">Privacy choices</button>
+          {' · '}
+          <a href="/privacy" className="underline">Privacy</a>
+        </p>
       </header>
 
       <div className="flex-1 flex flex-col lg:flex-row overflow-hidden">
